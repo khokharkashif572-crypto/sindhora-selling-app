@@ -1,0 +1,1 @@
+# sindhora-selling-app
