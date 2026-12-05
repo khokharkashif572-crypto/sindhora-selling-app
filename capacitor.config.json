@@ -1,0 +1,28 @@
+{
+  "appId": "com.sindhora.store",
+  "appName": "Sindhora Selling",
+  "webDir": "dist",
+  "server": {
+    "url": "https://ais-pre-odgfubg7sji3nb7jpsg253-706522232482.europe-west3.run.app/?app=selling",
+    "cleartext": false,
+    "androidScheme": "https",
+    "iosScheme": "https",
+    "allowNavigation": [
+      "ais-pre-odgfubg7sji3nb7jpsg253-706522232482.europe-west3.run.app",
+      "*.firebaseapp.com",
+      "*.googleapis.com",
+      "accounts.google.com",
+      "*.google.com"
+    ]
+  },
+  "ios": {
+    "contentInset": "always",
+    "backgroundColor": "#0D0D0E"
+  },
+  "android": {
+    "backgroundColor": "#0D0D0E",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
